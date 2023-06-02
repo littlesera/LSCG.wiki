@@ -1,5 +1,3 @@
-## Breathplay
-
 ### Hand Choking
 - Adds an escalating series of events if repeatedly choked by others.
 - Enabled under General, off by default.
