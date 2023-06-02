@@ -1,5 +1,3 @@
-## Miscellaneous
-
 ### Lipstick Kisses
 - Currently just uses the Mask slot and will not replace any existing masks (including Glitter)
 - A lipstick mark will be applied if kissed on the cheek/forehead/neck by someone with "lipstick" on (non-default mouth color)
