@@ -10,13 +10,13 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
 ```
 
 ## Features
-### Miscellaneous 
+### [[Miscellaneous|miscellaneous]]
 - Automatic lipstick marks, reaction to boops, functional chloroform, etc.
-### Custom Activities 
+### [[Custom Activities|custom-activities]]
 - Hand-hold leashing, tongue grabbing, and more, oh my!
-### Hypnosis 
+### [[Hypnosis|hypnosis]]
 - Customizable triggers, allowed users, cycling, immersion.
-### Breathplay 
+### [[Breathplay|breathplay||
 - Suffocation when choked or all airways are plugged up.
-### Injector Enhancements 
+### [[Injector Enhancements|injector-enhancements]]
 - Enhances the "Medical Injector" to add sedatives, brainwashing, aphrodisiac, and a net gun.
