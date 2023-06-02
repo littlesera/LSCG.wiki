@@ -1,4 +1,3 @@
-## Injector Enhancements
 This module inspects equipped medical injectors for keywords in the crafted name and description and enhances them with additional features when used. There are 5 supported "injector" types. Keywords are currently not configurable, but this may change in the future.
 
 - All three "debilitating" drug types are disabled by default and can be toggled individually.
