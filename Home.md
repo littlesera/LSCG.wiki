@@ -16,7 +16,7 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
 - Hand-hold leashing, tongue grabbing, and more, oh my!
 ### [[Hypnosis|hypnosis]]
 - Customizable triggers, allowed users, cycling, immersion.
-### [[Breathplay|breathplay||
+### [[Breathplay|breathplay]]
 - Suffocation when choked or all airways are plugged up.
 ### [[Injector Enhancements|injector-enhancements]]
 - Enhances the "Medical Injector" to add sedatives, brainwashing, aphrodisiac, and a net gun.
