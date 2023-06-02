@@ -1,4 +1,4 @@
-#### Trigger Words:
+#### Trigger Words
 - By default this module will select a random word from a filtered list of common english words as your active trigger word
   - If a 'Override Words' list is set it will use this list instead.
   - Override Words and Override Members can all be comma-separated lists
