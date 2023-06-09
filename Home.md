@@ -18,8 +18,10 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
 - Customizable triggers, allowed users, cycling, immersion.
 ### [[Breathplay|breathplay]]
 - Suffocation when choked or all airways are plugged up.
-### [[Injector Enhancements|injector-enhancements]]
+### [[Drug Enhancements|drug-enhancements]]
 - Enhances the "Medical Injector" to add sedatives, brainwashing, aphrodisiac, and a net gun.
+### Item Interactions
+- Automates certain handheld item interactions such as gagging, stealing, etc.
 
 # Special Thanks
 
@@ -27,5 +29,5 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
     - Great help getting started and becoming familiar with the BCT api
     - Excellent extension and examples
     - Encouragement and collaborative ideas (special activities)
- - Andrew, Bean, & Megg
-    - Testing and feedback 
+ - Andrew, Bean, Gwen, & Megg
+    - Testing, ideas, and feedback 
