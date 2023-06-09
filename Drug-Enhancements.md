@@ -3,6 +3,9 @@ This module inspects equipped items for keywords in the crafted name and descrip
 - All three "debilitating" drug types are disabled by default and can be toggled individually.
 - The 'Immersive' option will prevent LSCG setting access while incapacitated.
 - Drugs can be administered via medical injector, filled glass, or mug.
+- If the drug is administered via a drink, you and the target will roll activity checks to determine if the force is successful
+  - If the target's mouth is forced open by a gag they automatically fail.
+  - The results of this check roll is displayed in the message, this can be toggled off in the general settings configuration.
 
 ### Sedative
 - Keywords: "_sedative_" "_tranquilizer_"
@@ -25,4 +28,4 @@ This module inspects equipped items for keywords in the crafted name and descrip
 - Keywords: "_net gun_" "_netgun_"
 - Replaces "Inject" activities with a "Shoot Netgun" on the arms location, if the 'devices' slot is not already used.
 - Will fire a net at the target!
-- If "Chaotic netgun" setting is enabled, there is a 50/50 chance that the user will miss-fire and hit someone else (including themselves!)
+- If the "Chaotic netgun" setting is enabled, there is a 50/50 chance that the user will miss-fire and hit someone else (including themselves!)
