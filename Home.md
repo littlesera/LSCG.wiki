@@ -20,7 +20,7 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
 - Suffocation when choked or all airways are plugged up.
 ### [[Drug Enhancements|drug-enhancements]]
 - Enhances the "Medical Injector" to add sedatives, brainwashing, aphrodisiac, and a net gun.
-### Item Interactions
+### [[Item Interactions|item-interactions]]
 - Automates certain handheld item interactions such as gagging, stealing, etc.
 
 # Special Thanks
