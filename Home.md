@@ -1,6 +1,8 @@
 # Little Sera Scripts!
 ***DISCLAIMER***: Script under rapid development, if you have crashing errors suggestion is to disable it for a little bit :3
 
+[Latest Release!](https://github.com/littlesera/LSCG/releases/latest)
+
 ### TamperMonkey install:
 https://github.com/littlesera/LSCG/raw/main/lscgLoader.user.js
 
