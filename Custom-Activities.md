@@ -8,3 +8,5 @@ Currently, all custom activities are enabled, with potential toggles coming late
   - If the receiver is also using LSCG, will behave like a leash and work in both directions. The holder can use "Release Hand" activity to release.
 - Pinch/Release Ear
   - Patches vanilla pinch ear to be a toggle state that will also behave like leashing.
+- Grab/Release Arm
+  - Behaves like Hold-Hand, currently piggy backs directly on that listing
