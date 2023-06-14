@@ -1,7 +1,9 @@
 Added automated activities around certain handheld item types. All item transferences maintain crafted properties.
 
 - Gagging
-  - Will use either the ballgag or panties and move between hand and mouth.
+  - Can use most anything handheld item that can be put in a mouth, and put it in that mouth.
+- Necklaces
+  - Can move things between a mouth and around the neck. Activity targets the mouth slots.
 - Giving
   - Transfers the item you are holding to the target if they have empty hands.
 - Stealing
