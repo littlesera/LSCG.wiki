@@ -13,15 +13,15 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
 
 ## Features
 ### [[Miscellaneous|miscellaneous]]
-- Automatic lipstick marks, reaction to boops, functional chloroform, etc.
+- Automatic lipstick marks, reaction to boops, etc.
 ### [[Custom Activities|custom-activities]]
 - Hand-hold leashing, tongue grabbing, and more, oh my!
 ### [[Hypnosis|hypnosis]]
 - Customizable triggers, allowed users, cycling, immersion.
 ### [[Breathplay|breathplay]]
-- Suffocation when choked or all airways are plugged up.
+- Choking collar, suffocation when choked or all airways are plugged up.
 ### [[Drug Enhancements and Net gun|drug-enhancements-and-net-gun]]
-- Enhances the "Medical Injector" to add sedatives, brainwashing, aphrodisiac, and a net gun.
+- Adds various support for sedatives, brainwashing, aphrodisiac, functional chloroform, and a net gun.
 ### [[Item Interactions|item-interactions]]
 - Automates certain handheld item interactions such as gagging, stealing, etc.
 
