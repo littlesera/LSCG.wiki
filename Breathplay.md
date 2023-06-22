@@ -22,4 +22,6 @@ This module must be "purchased from Andrew" to enable ( bit of RP fun). If you c
   - The fourth level is designed for the highest punishment requirements. It will completely close around the wearer's neck, suffocating them.
     - For safety, the collar continually monitors the wearer's life signs and qutomatically releases as soon as they loose consciousness to prevent any permanent damage.
 - The module must be attached to a specific collar using the "update" button
+  - Clicking this button will configure the module to be active with the current collar you are wearing
+    - It will only activate if you are wearing this collar when triggered
   - For best results, use a crafted collar
