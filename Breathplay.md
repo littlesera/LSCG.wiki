@@ -21,3 +21,5 @@ This module must be "purchased from Andrew" to enable ( bit of RP fun). If you c
   - The third level nearly completely suffocates the wearer, holding tight, bluring their vision, and garbling their speech for a minute before releasing back downt o level 2
   - The fourth level is designed for the highest punishment requirements. It will completely close around the wearer's neck, suffocating them.
     - For safety, the collar continually monitors the wearer's life signs and qutomatically releases as soon as they loose consciousness to prevent any permanent damage.
+- The module must be attached to a specific collar using the "update" button
+  - For best results, use a crafted collar
