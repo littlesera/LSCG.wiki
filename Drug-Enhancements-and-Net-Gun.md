@@ -29,3 +29,12 @@ This module inspects equipped items for keywords in the crafted name and descrip
 - Replaces "Inject" activities with a "Shoot Netgun" on the arms location, if the 'devices' slot is not already used.
 - Will fire a net at the target!
 - If the "Chaotic netgun" setting is enabled, there is a 50/50 chance that the user will miss-fire and hit someone else (including themselves!)
+
+## Continuous Delivery
+### Latex Respirator
+- Requires a crafted Latex Respirator with LSCG drug keyword(s)
+- Respirator must have small or large tubes and they must have glow on to be "activated"
+- Drug levels will slowly grow over time, with random events resulting in emotes, jumps in drug level, incapacitation minigames, and forced orgasms
+- Once a respirator is "activated" (by wearing + turning the glow on) it will last an hour until it runs out of "gas"
+  - Repirators can be reloaded by turning the 'glow' back on.
+- Supports BCX cursing the respirator settings which can result in auto-reloading.
