@@ -21,7 +21,7 @@ This module inspects equipped items for keywords in the crafted name and descrip
 - Increasing levels of aphrodisiac will cause the victim to be more and more aroused, but will only orgasm if injected beyond the max.
 - Includes togglable 'heartbeat' sound that increases in frequency the higher the level of the drug.
 ### Antidote
-- Keywords: "_antidote_" "_curing_" "_healing_"
+- Keywords: "_antidote_" "_healing_" "_curing_" "_cure_"
 - Will cure a victim of all their current drug effects and awaken them from any drug-related incapacitated state.
 ### Net Gun
 - Medical Injector only
