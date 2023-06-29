@@ -29,6 +29,7 @@ This module inspects equipped items for keywords in the crafted name and descrip
 - Replaces "Inject" activities with a "Shoot Netgun" on the arms location, if the 'devices' slot is not already used.
 - Will fire a net at the target!
 - If the "Chaotic netgun" setting is enabled, there is a 50/50 chance that the user will miss-fire and hit someone else (including themselves!)
+- If a net gun's name/description contains the name of a crafted net of yours, it will apply that net
 
 ## Continuous Delivery
 ### Latex Respirator
