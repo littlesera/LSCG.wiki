@@ -30,6 +30,7 @@ This module inspects equipped items for keywords in the crafted name and descrip
 - Will fire a net at the target!
 - If the "Chaotic netgun" setting is enabled, there is a 50/50 chance that the user will miss-fire and hit someone else (including themselves!)
 - If a net gun's name/description contains the name of a crafted net of yours, it will apply that net
+  - If your craftign list does not contain the item, but your gun's crafter is in the room and their list has the net, it will use theirs.
 
 ## Continuous Delivery
 ### Latex Respirator
