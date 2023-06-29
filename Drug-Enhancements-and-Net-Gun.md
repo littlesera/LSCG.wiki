@@ -38,3 +38,15 @@ This module inspects equipped items for keywords in the crafted name and descrip
 - Once a respirator is "activated" (by wearing + turning the glow on) it will last an hour until it runs out of "gas"
   - Repirators can be reloaded by turning the 'glow' back on.
 - Supports BCX cursing the respirator settings which can result in auto-reloading.
+
+## Chloroform
+- Having chloroform applied to your mouth will start a ~30s chain of events that will result in your unconsciousness
+- If you are able to remove the chloroform before fully passing out it will reset
+- Once asleep your chat will be blocked similarly to being under hypnosis
+- Removing chloroform after falling asleep will result in a gradual reawakening
+- By default a 'dose' of chloroform lasts for an hour unless configured to never run out.
+  - Wearing off will be a more gradual awakening, and the cloth can be removed and replaced to re-apply 'dosage'
+#### Immersive Chloroform:
+- Will prevent LSCG settings access while asleep
+- Prevents self or other character access, leaving rooms, accessing wardrobe while asleep
+- Blinds and deafens while asleep
