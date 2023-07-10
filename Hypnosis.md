@@ -14,6 +14,7 @@
 - Will prevent LSCG settings access while hypnotized
 - Disables hypno console commands
 - Prevents leaving rooms while hypnotized
+- Hides and obfuscates triggers and awakeners in chat
 
 ## Remote Access
 Enabling and configuring this allows for other LSCG users to have control over your existing hypnosis settings, including your trigger words, your hypnosis length, cooldown, and they could even lock you out after they have their way with you!
