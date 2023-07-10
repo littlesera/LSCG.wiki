@@ -3,6 +3,7 @@ This module inspects equipped items for keywords in the crafted name and descrip
 - All three "debilitating" drug types are disabled by default and can be toggled individually.
 - The 'Immersive' option will prevent LSCG setting access while incapacitated.
 - Drugs can be administered via medical injector, filled glass, or mug.
+  - (v0.1.13) Number of 'sips' per filled glass is now configurable. Set to 0 for unlimited.
 - If the drug is administered via a drink, you and the target will roll activity checks to determine if the force is successful
   - If the target's mouth is forced open by a gag they automatically fail.
   - The results of this check roll is displayed in the message, this can be toggled off in the general settings configuration.
