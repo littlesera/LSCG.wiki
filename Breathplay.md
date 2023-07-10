@@ -1,7 +1,8 @@
 ### Hand Choking
 - Adds an escalating series of events if repeatedly choked by others.
 - Enabled under General, off by default.
-- Will automatically release after a minute if not choked further.
+- Must be released to breath freely again.
+  - An escape can be attempted once a minute
 - Repeated actions will lead to pass out and release.
 
 ### Gag Suffocation
