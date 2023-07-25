@@ -8,6 +8,10 @@
 - If booped too rapidly, reaction emotes will evolve to reflect this, respecting if you are bound or not
 - If continued to be booped your nose may 'overload' and pause reactions for a period of time
 
+### Shared Crafting
+- If enabled in 'General' other LSCG users in the room will have access to your crafted items on themselves and others in addition to yourself.
+- This is an opt-in method for LSCG users to bring back some of the original crafting behavior
+
 ## Chat Commands
 All commands are prefixed by `/lscg`
 
