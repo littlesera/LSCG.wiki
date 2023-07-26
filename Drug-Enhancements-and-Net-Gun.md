@@ -25,7 +25,7 @@ This module inspects equipped items for keywords in the crafted name and descrip
 - Keywords: "_antidote_" "_healing_" "_curing_" "_cure_"
 - Will cure a victim of all their current drug effects and awaken them from any drug-related incapacitated state.
 ### Net Gun
-- Medical Injector only
+- Medical Injector only <sub>(also wand and baguette for comedy purposes!)</sub>
 - Keywords: "_net gun_" "_netgun_"
 - Replaces "Inject" activities with a "Shoot Netgun" on the arms location, if the 'devices' slot is not already used.
 - Will fire a net at the target!
