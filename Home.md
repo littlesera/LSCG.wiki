@@ -24,6 +24,8 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
 - Adds various support for sedatives, brainwashing, aphrodisiac, functional chloroform, and a net gun.
 ### [[Item Interactions|item-interactions]]
 - Automates certain handheld item interactions such as gagging, stealing, etc.
+### [[Magic™|magic]]
+- Craftable, sharable, quaffable spell effects
 
 # Special Thanks
 
