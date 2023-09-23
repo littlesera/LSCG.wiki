@@ -1,0 +1,1 @@
+Magic is an opt-in system to craft and apply custom sets of LSCG effects.
