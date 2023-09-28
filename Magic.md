@@ -39,6 +39,12 @@ There are a number of different spell effects, with more being added over time. 
 * **Wardrobe/Equipment Changing** - these effects take an encoded outfit string similar to BCX or MBS and apply them to the target in various ways.
 * **Pairing** - these effects require a second target for their full behavior. An example is orgasm siphoning, which 'steals' orgasms from the source, denying them, and 'gifts' them to the target.
 
+### Spell Duration
+By default, a spell's length is set to 5 min * the difference in the activity rolls between the caster and target. For example, if a caster rolls 15 and the target rolls 10, the spell's effects will last 25 minutes.
+There are some settings to modify this behavior on the 4th page of magic preferences:
+* **Limited Spell Duration** - if this is unchecked spells cast on you will not have any expiration. True by default
+* **Maximum Spell Duration** - if spell duration is limited, this value will set a maximum number of minutes spell effects can last. If set to 0 it will just do the above default behavior.
+
 ### Other Features/Instructions
 * In order to cast a spell, you must be wielding a 'wand'
 * If you are wielding a 'wand' crafted by another user, beware your spells might backfire
