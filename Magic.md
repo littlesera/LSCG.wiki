@@ -41,7 +41,7 @@ There are a number of different spell effects, with more being added over time. 
 
 ### Spell Duration
 By default, a spell's length is set to 5 min * the difference in the activity rolls between the caster and target. For example, if a caster rolls 15 and the target rolls 10, the spell's effects will last 25 minutes.
-There are some settings to modify this behavior on the 4th page of magic preferences:
+There are some settings to modify this behavior:
 * **Limited Spell Duration** - if this is unchecked spells cast on you will not have any expiration. True by default
 * **Maximum Spell Duration** - if spell duration is limited, this value will set a maximum number of minutes spell effects can last. If set to 0 it will just do the above default behavior.
 
