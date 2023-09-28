@@ -51,3 +51,7 @@ There are some settings to modify this behavior:
 * If you and another user are both wielding 'wands' you may teach them spells from your spellbook, copying them over
   * This would be the method for a locked user to learn new spells
 * When a spell is cast on you, you will make an LSCG activity roll to save against it unless configured otherwise
+
+Casting performed using button in character dialog:
+
+![image](https://github.com/littlesera/LSCG/assets/126942824/067143fe-7823-4e22-aade-fac1348f234d)
