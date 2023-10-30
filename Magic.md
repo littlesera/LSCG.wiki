@@ -20,6 +20,8 @@ Here are the options for Wild Magic:
 
 ### Spell Crafting
 Spells may be named and crafted with up to 3 distinct spell effects. You can mix up to 3 effects together for thousands of unique combinations. They can also be configured to be 'brewed' into potion bottles/filled glasses/mugs. For spells used as a potion, the mod will look for the spell name in the drink's crafted name or description similar to the drug enhancements keywords.
+#### Outfit and Polymorph Effects
+Each of these takes a base64 encoded ItemBundle[] array of game assets that will be applied based on its configuration. You can get these encoded strings using BCX export in the wardrobe, or by using ```/lscg get-outfit-code [target]``` or ```/lscg get-polymorph-code [target]``` commands. Alternatively, you can use an MBS wheel set by entering its name in the same 'code' field. Finally, wardrobe outfits are available for use by using the numerical index of the wardrobe slot in the same 'code' field.
 
 ### Spell Effects
 There are various spell effects available, and more may be added over time. You can find their detailed descriptions in the LSCG settings as you scroll through them. In general, these effects fall into three main categories:
