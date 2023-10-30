@@ -20,15 +20,16 @@ Here are the options for Wild Magic:
 
 ### Spell Crafting
 Spells may be named and crafted with up to 3 distinct spell effects. You can mix up to 3 effects together for thousands of unique combinations. They can also be configured to be 'brewed' into potion bottles/filled glasses/mugs. For spells used as a potion, the mod will look for the spell name in the drink's crafted name or description similar to the drug enhancements keywords.
-#### Outfit and Polymorph Effects
-Each of these takes a base64 encoded ItemBundle[] array of game assets that will be applied based on its configuration. You can get these encoded strings using BCX export in the wardrobe, or by using ```/lscg get-outfit-code [target]``` or ```/lscg get-polymorph-code [target]``` commands. Alternatively, you can use an MBS wheel set by entering its name in the same 'code' field. Finally, wardrobe outfits are available for use by using the numerical index of the wardrobe slot in the same 'code' field.
-* NOTE: To try and save bandwidth, pasted strings are parsed, and items that do not apply to the effect are removed. This means an encoded string of an entire appearance pasted into a polymorph effect will not save any of the clothing/items in the array. Recognize that this means you won't be able to copy an encoded string from an outfit effect to a polymorph effect and expect it to work.
 
 ### Spell Effects
 There are various spell effects available, and more may be added over time. You can find their detailed descriptions in the LSCG settings as you scroll through them. In general, these effects fall into three main categories:
 * **Standard** - These include effects like "arousing," "blinding," or "enlarging," among others. Standard effects apply a condition to the target until it's removed.
 * **Wardrobe/Equipment Changing** - These effects take an encoded outfit string, similar to BCX or MBS, and apply them to the target in various ways, altering their appearance.
 * **Pairing** - Pairing effects require a second target for their full behavior. An example is orgasm siphoning, which 'steals' orgasms from the source, denying them, and 'gifts' them to the target.
+
+#### Outfit and Polymorph Effects
+Each of these takes a base64 encoded ItemBundle[] array of game assets that will be applied based on its configuration. You can get these encoded strings using BCX export in the wardrobe, or by using ```/lscg get-outfit-code [target]``` or ```/lscg get-polymorph-code [target]``` commands. Alternatively, you can use an MBS wheel set by entering its name in the same 'code' field. Finally, wardrobe outfits are available for use by using the numerical index of the wardrobe slot in the same 'code' field.
+* NOTE: To try and save bandwidth, pasted strings are parsed, and items that do not apply to the effect are removed. This means an encoded string of an entire appearance pasted into a polymorph effect will not save any of the clothing/items in the array. Recognize that this means you won't be able to copy an encoded string from an outfit effect to a polymorph effect and expect it to work.
 
 ### Remote Access
 Control remote access to your magic settings. These are very similar to other LSCG remote settings with a few new bells and whistles.
