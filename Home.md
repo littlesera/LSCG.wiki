@@ -17,7 +17,7 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
 ### [[Custom Activities|custom-activities]]
 - Hand-hold leashing, tongue grabbing, and more, oh my!
 ### [[Hypnosis|hypnosis]]
-- Customizable triggers, allowed users, cycling, immersion.
+- Customizable triggers, allowed users, cycling, immersion, suggestions.
 ### [[Breathplay|breathplay]]
 - Choking collar, suffocation when choked or all airways are plugged up.
 ### [[Drug Enhancements and Net gun|drug-enhancements-and-net-gun]]
