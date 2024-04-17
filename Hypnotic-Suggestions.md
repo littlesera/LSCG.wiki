@@ -11,6 +11,9 @@ Once a suggestion is set, it will listen for its trigger whether you are in tran
 If the trigger is spoken, you (the subject) will be given a opportunity to resist the suggestion. The way resisting works is it is a d100 dice roll + half your dom rating (negative for sub). If this number is higher than half the speaker's influence + half the suggestion creator's influence, you successfully resist. If the target influence is already high enough you will auto-fail and submit to the suggestion.
 
 Someone's influence over you changes over time, increasing when you submit to their suggestions and decreasing if you resist, if the suggestion is invalid, and gradually over time.
+
 You can see who has influence over you with the "/lscg show-influence" command
 You can additionally see what suggestions are in your mind with "/lscg show-suggestions"
 Both of these commands are blocked if LSCG is set to be immersive.
+
+!!work in progress!!
