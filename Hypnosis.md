@@ -20,6 +20,9 @@
 Enabling and configuring this allows for other LSCG users to have control over your existing hypnosis settings, including your trigger words, your hypnosis length, cooldown, and they could even lock you out after they have their way with you!
 - The button is in the upper left of another character's profile page.
 - It is disabled by default and you do have some control over how/who/and when someone can access your settings. There are options to require you to be in a trance to gain remote access, only allow the person who hypnotized you in, and a dangerous setting to let remote users modify your override member id list.
+
+### [Suggestions](Hypnotic-Suggestions)
+
 ### NOTES
 - If remote access is enabled, your owner will always have access to your settings. This is sort of a 'lifeline' in case you get truly stuck.
 - Remote Access honors your hypnosis override member id list, including using BC item permissions if none are set!
