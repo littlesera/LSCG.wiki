@@ -1,3 +1,4 @@
+# General Item Activities
 Added automated activities around certain handheld item types. All item transferences maintain crafted properties.
 
 - Gagging
@@ -11,6 +12,8 @@ Added automated activities around certain handheld item types. All item transfer
   - The results of this roll check is displayed, which can be toggled off in the general settings configuration
 - Coiled Rope
   - Long or short works, used to directly tie slots
+
+# "Tamperproof" Items
 
 Any crafted item can be made have "tamperproof" behavior by adding one of the following keywords to its crafted name or description: 
   * "tamperproof"
