@@ -11,3 +11,24 @@ Added automated activities around certain handheld item types. All item transfer
   - The results of this roll check is displayed, which can be toggled off in the general settings configuration
 - Coiled Rope
   - Long or short works, used to directly tie slots
+
+Any crafted item can be made have "tamperproof" behavior by adding one of the following keywords to its crafted name or description: 
+  * "tamperproof"
+  * "tamper proof"
+  * "tamper-proof"
+
+These 'tamperproof' items then can be given specific meddling punishment behaviors by adding more keywords:
+* Electrifying
+  * "electric"
+  * "electrified",
+  * "shocking"
+* Self-Tightening
+  * "self-tightening"
+  * "selftightening"
+  * "self tightening"
+  * "auto-tightening"
+  * "auto tightening"
+* Subduing
+  * "sedating"
+  * "numbing"
+  * "subduing"
