@@ -26,6 +26,8 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
 - Automates certain handheld item interactions such as gagging, stealing, etc.
 ### [[Magic™|magic]]
 - Craftable, sharable, quaffable spell effects
+### [[Splatters|splatters]]
+- Automatic application of "Splatters" item, cumplay, etc.
 
 # Special Thanks
 
