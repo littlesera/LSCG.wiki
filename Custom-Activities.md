@@ -12,6 +12,8 @@ All custom activities register themselves just like normal ones, and users of LS
   - Patches vanilla pinch ear to be a toggle state that will also behave like leashing.
 - Grab/Release Arm
   - Behaves like Hold-Hand, currently piggy backs directly on that listing
+- "Eat"
+  - BC now has an eat for popcorn, which is separate. LSCG requires either baguette, or 'edible' in the crafted description. Upon eating any crafted drug/potion could apply.
 - Many more!
 
 ### Activity Configuration
