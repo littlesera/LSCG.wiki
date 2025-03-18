@@ -10,7 +10,8 @@ This LSCG feature provides a way to automatically apply this either via custom a
 * Lovers Only: If checked only your lovers or those on the whitelist may apply splatters to you.
 * Whitelist: comma-separated list of member id numbers explicitly allowed to apply splatter. Lovers are automatically considered whitelisted
 * Blacklist: comma-separated list of member id numbers explicitly disallowed to apply splatter. This could include member numbers on your lovers list.
-* Color Override: TBD
+* Color Override: Hex code of the splatter color you will use when applying
+* Minimum Required Arousal: Arousal you must be at to give splatters. Default 90
 
 # Auto Splatter behavior
 Upon orgasm, if you have enabled give and auto splatter you will be prompted to select a splatter target, followed by splatter location. This menu is on a timer, so if you don't choose or are afk it will timeout and resolve as nowhere.
