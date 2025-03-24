@@ -10,7 +10,8 @@ This LSCG feature provides a way to automatically apply this either via custom a
 * Lovers Only: If checked only your lovers or those on the whitelist may apply splatters to you.
 * Whitelist: comma-separated list of member id numbers explicitly allowed to apply splatter. Lovers are automatically considered whitelisted
 * Blacklist: comma-separated list of member id numbers explicitly disallowed to apply splatter. This could include member numbers on your lovers list.
-* Color Override: Hex code of the splatter color you will use when applying
+* Splatter Color Override: Override color [hex code] for splatter application. Can comma separate possible values (eg: #FFF, #F0F0F0).
+* Splatter Opacity % Override: Override opacity for splatter application. Can comma separate possible values and provide range (eg: 20, 60-100).
 * Minimum Required Arousal: Arousal you must be at to give splatters. Default 90
 
 # Auto Splatter behavior
