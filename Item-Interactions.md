@@ -35,3 +35,27 @@ These 'tamperproof' items then can be given specific meddling punishment behavio
   * "sedating"
   * "numbing"
   * "subduing"
+
+# "Chaotic" and "Evolving"
+These items change themselves, either at random (chaotic) or getting increasingly more restrictive (evolving).
+To create a chaotic or evolving item, place at least one of the following keywords in the crafting name or description. (Note: Because these items can change themselves the keywords must be contained inside square brackets. This is to preserve vanilla behavior for vanilla users. Apologies for the divergent requirements, hopefully all lscg properties can be configured in a more unified way in the future.)
+* **Chaotic keywords:**
+  * [chaotic]
+  * [living]
+  * [sentient]
+  * [changing]
+* **Evolving keywords:**
+  * [evolving]
+  * [evolve]
+  * [spreading]
+  * [spread]
+
+By default, these items will change themselves every 10 minutes. This can be somewhat adjusted by adding additional keywords:
+* Quick keywords (every 3 minutes):
+  * quick
+  * quickly
+  * rapidly
+  * fast
+* Slow keywords (every 30 minutes):
+  * slow
+  * slowly
