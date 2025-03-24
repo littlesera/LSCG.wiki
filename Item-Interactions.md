@@ -10,6 +10,9 @@ Added automated activities around certain handheld item types. All item transfer
 - Stealing
   - Uses an activity check to determine if you succeed in stealing the item out of the target's hands
   - The results of this roll check is displayed, which can be toggled off in the general settings configuration
+- Swapping
+  - Used to trade held items with someone, requires both to be using LSCG, and will prompt them to accept
+  - If they deny, you will have an opportunity to steal
 - Coiled Rope
   - Long or short works, used to directly tie slots
 
