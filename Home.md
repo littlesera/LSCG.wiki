@@ -28,6 +28,8 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
 - Craftable, sharable, quaffable spell effects
 ### [[Splatters|splatters]]
 - Automatic application of "Splatters" item, cumplay, etc.
+### [[Cursed Items|cursed-items]]
+- Craftable Items that, when worn, will apply specific outfit sets
 
 # Special Thanks
 
