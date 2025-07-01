@@ -13,5 +13,5 @@
 - This is an opt-in method for LSCG users to bring back some of the original crafting behavior
 
 ## Chat Commands
-All commands are prefixed by `/lscg`
-See `/lscg help` in game for a full list of commands and their descriptions.
+- All commands are prefixed by `/lscg`
+- See `/lscg help` in game for a full list of commands and their descriptions.
