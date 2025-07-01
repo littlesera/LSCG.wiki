@@ -1,0 +1,38 @@
+Allows for the creation of key items linked to outfits that, when worn, will apply their outfit one item at a time until the entire outfit is applied or the key item is removed.
+
+Inspiration from @Azer147
+
+## Settings
+
+### Page 1 - General Settings
+![image](https://github.com/user-attachments/assets/278e6456-f577-44ed-843f-8f439ed02260)
+
+* **Enable Cursed Items** - Enables using cursed items. Required to create or wear.
+* **Vulnerable** - If true, cursed items applied to you will be active. Otherwise you will not be affected.
+* **Allowed Crafter** - Configure who's cursed items are allowed to activate on you. Follows: Everyone > Friends > Lovers > Whitelist > Owner > Self
+* **Suppress Emotes** - Fast cursed items can be fairly chatty. If this is true, you will never give public emoted when cursed items worn by you spread. NOTE: you will recieve local messages letting you know of their growth.
+
+Page 2 - Crafting
+![image](https://github.com/user-attachments/assets/98614281-f64a-4ccf-9910-fab24808d2bb)
+* **Cursed Item Name** - Identifier of the cursed item. Used in the crafted 'key item' name or description.
+* **Enabled** - Whether this specific curse will activate. NOTE: if someone is already wearing an activated instance of this curse, it will not deactivate on disable. This applies to new instances only.
+* **Applied Outfit** - Name of the LSCG outfit that will be applied by this curse.
+* **Inexhaustable** - If true, the 'key item' will continue to enforce the outfit is applied until it is either removed or dispelled. If false, the 'key item' will deactivate and fall off once it completes its full outfit.
+* **Suppress Emote** - Similar to the general setting, but specific to this cursed item only and suppresses for anyone wearing it.
+* **Speed** - Determines at what interval the cursed item will check and apply its next item.
+  * _Slow_ - Every 15 minutes
+  * _Medium_ - Every 1 miunute
+  * _Fast_ - Every 10 seconds
+  * _Instant_ - The outfit will be applied in its entirety all at once
+  * _Custom_ - Configurable interval in seconds, between 1 second and 1 hour
+
+## Crafting and Using
+
+To craft a 'key item' for a curse: 
+* Craft anything that includes the keywords "cursed" or "enchanted" in its name or description.
+* Make sure this crafted item also includes the Cursed Item Name from the above configuration.
+* That's it! Slap your new cursed item onto any consenting vulnerable victim and watch it grow!
+
+NOTE: This crafted 'key item' might overlap with a slot in the applied outfit. If that is the case LSCG will follow this logic:
+* If the curse is inexhaustable, the key item will remain and the outfit's overlapping item will not be applied.
+* Otherwise, the overlapping item will be the last item applied by the curse, deactivating as it is finally replaced!
