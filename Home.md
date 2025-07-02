@@ -14,6 +14,8 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
 ## Features
 ### [[Miscellaneous|miscellaneous]]
 - Automatic lipstick marks, reaction to boops, etc.
+### [[Outfit Collection|outfit-collection]]
+- Store and edit outfits for use in other LSCG features
 ### [[Custom Activities|custom-activities]]
 - Hand-hold leashing, tongue grabbing, and more, oh my!
 ### [[Hypnosis|hypnosis]]
