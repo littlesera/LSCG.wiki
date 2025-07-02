@@ -10,7 +10,9 @@ Inspiration from @Azer147
 * **Enable Cursed Items** - Enables using cursed items. Required to create or wear.
 * **Vulnerable** - If true, cursed items applied to you will be active. Otherwise you will not be affected.
 * **Allowed Crafter** - Configure who's cursed items are allowed to activate on you. Follows: Everyone > Friends > Lovers > Whitelist > Owner > Self
-* **Suppress Emotes** - Fast cursed items can be fairly chatty. If this is true, you will never give public emoted when cursed items worn by you spread. NOTE: you will recieve local messages letting you know of their growth.
+* **Suppress Emotes** - Fast cursed items can be fairly chatty. If this is true, you will never give public emoted when cursed items worn by you spread.
+  * NOTE: you will recieve local messages letting you know of their growth.
+* **Always Exhaust:** - Will treat every cursed item on you as exhuastable, regardless of item setting. (Key item will always fall off when complete)
 
 Page 2 - Crafting
 ![image](https://github.com/user-attachments/assets/98614281-f64a-4ccf-9910-fab24808d2bb)
@@ -36,3 +38,5 @@ To craft a 'key item' for a curse:
 NOTE: This crafted 'key item' might overlap with a slot in the applied outfit. If that is the case LSCG will follow this logic:
 * If the curse is inexhaustable, the key item will remain and the outfit's overlapping item will not be applied.
 * Otherwise, the overlapping item will be the last item applied by the curse, deactivating as it is finally replaced!
+* Items applied will attempt to remove any currently work items in the same slots using the crafter's lock access.
+  * A rando stranger giving you a cursed item will not replace a lover locked item, only a cursed item crafted by your owner can replace owner locked items, etc.
