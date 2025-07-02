@@ -5,7 +5,7 @@ Inspiration from @Azer147
 ## Settings
 
 ### Page 1 - General Settings
-![image](https://github.com/user-attachments/assets/278e6456-f577-44ed-843f-8f439ed02260)
+![image](https://github.com/user-attachments/assets/e808383a-7c39-44b2-b4dc-4fa4d962e00c)
 
 * **Enable Cursed Items** - Enables using cursed items. Required to create or wear.
 * **Vulnerable** - If true, cursed items applied to you will be active. Otherwise you will not be affected.
