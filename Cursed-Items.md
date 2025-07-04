@@ -14,14 +14,16 @@ Inspiration from @Azer147
   * NOTE: you will recieve local messages letting you know of their growth.
 * **Always Exhaust:** - Will treat every cursed item on you as exhuastable, regardless of item setting. (Key item will always fall off when complete)
 
-Page 2 - Crafting
-![image](https://github.com/user-attachments/assets/98614281-f64a-4ccf-9910-fab24808d2bb)
+### Page 2 - Crafting
+![image](https://github.com/user-attachments/assets/a4674f04-6eca-4868-adda-b9b9ef3de0fa)
 * **Cursed Item Name** - Identifier of the cursed item. Used in the crafted 'key item' name or description.
-* **Enabled** - Whether this specific curse will activate. NOTE: if someone is already wearing an activated instance of this curse, it will not deactivate on disable. This applies to new instances only.
 * **Applied Outfit** - Name of the LSCG outfit that will be applied by this curse.
 * **Inexhaustable** - If true, the 'key item' will continue to enforce the outfit is applied until it is either removed or dispelled. If false, the 'key item' will deactivate and fall off once it completes its full outfit.
+* **Enabled** - Whether this specific curse will activate. NOTE: if someone is already wearing an activated instance of this curse, it will not deactivate on disable. This applies to new instances only.
 * **Suppress Emote** - Similar to the general setting, but specific to this cursed item only and suppresses for anyone wearing it.
-* **Speed** - Determines at what interval the cursed item will check and apply its next item.
+* **Strip Level** - Determines what type of wardrobe items are removed with the curse. These are removed one at a time alongside added items.
+* **Insta-Strip** - Removes all stripped items at the start of the curse, regardless of the apply speed below.
+* **Apply Speed** - Determines at what interval the cursed item will check and apply its next item.
   * _Slow_ - Every 15 minutes
   * _Medium_ - Every 1 miunute
   * _Fast_ - Every 10 seconds
