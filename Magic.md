@@ -74,3 +74,4 @@ If you choose to cast or teach a spell, you'll see a list of spells to choose fr
 
 Now, you're all set to embark on your magical adventures with your chosen wand and spellcasting abilities. Enjoy the enchantment!
 
+NOTE: to "Teach" you and your pupil must both be holding a magic item (wand, etc)
