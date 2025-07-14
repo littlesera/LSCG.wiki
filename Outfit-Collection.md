@@ -1,5 +1,5 @@
 ## Outfit Listing
-<img width="1798" height="908" alt="image" src="https://github.com/user-attachments/assets/0a91eb99-b519-4c67-9e49-43634bcb4df9" />
+<img width="1799" height="905" alt="image" src="https://github.com/user-attachments/assets/50b14ff2-e30f-49ae-b6b7-507bcfe9524c" />
 
 1) **Outfit List** - The list of your current outfits. Click one to edit.
 2) **Create New Outfit** - Create a new outfit. Parse an outfit code, or simply create a combination of multiple existing outfits.
@@ -9,7 +9,7 @@
 > **Local Storage** - Stores LSCG outfit data in your browser's localStorage location. [_**WARNING:** This location does not persist if using incognito mode, and will be deleted when the window closes!_]
 
 ## Outfit Editor
-<img width="1800" height="900" alt="image" src="https://github.com/user-attachments/assets/6e7555fa-2b65-43a2-8aec-388af3575fac" />
+<img width="1794" height="892" alt="image" src="https://github.com/user-attachments/assets/c56a0e4e-e463-49af-a389-bc752f14f918" />
 
 1) **Outfit Name** - This is used to identify the outfit (eg. when used in cursed items, magic spells, etc).
 2) **Outfit Code** - This is the base64 encoded representation of the outfit. Paste new codes in here or copy out for sharing/saving.
