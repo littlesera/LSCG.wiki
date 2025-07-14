@@ -1,5 +1,12 @@
 ## Outfit Listing
-![image](https://github.com/user-attachments/assets/6df0561f-b91c-48ea-98ba-2e82e1593eca)
+<img width="1798" height="908" alt="image" src="https://github.com/user-attachments/assets/0a91eb99-b519-4c67-9e49-43634bcb4df9" />
+
+1) **Outfit List** - The list of your current outfits. Click one to edit.
+2) **Create New Outfit** - Create a new outfit. Parse an outfit code, or simply create a combination of multiple existing outfits.
+3) **Storage Meter** - If storing outfits on BC server, this gives you an indication of the maximum allowed collection capacity. If you start experiencing rate limits and this storage is full, try removing some outfits or changing storage location.
+4) **Storage Location** - Determines where your outfit collection data will be stored. Options include:
+> **BC Server** - The default, stores LSCG outfit data in its own keyed extension storage location separate from LSCG main settings.
+> **Local Storage** - Stores LSCG outfit data in your browser's localStorage location. [_**WARNING:** This location does not persist if using incognito mode, and will be deleted when the window closes!_]
 
 ## Outfit Editor
 <img width="1800" height="900" alt="image" src="https://github.com/user-attachments/assets/6e7555fa-2b65-43a2-8aec-388af3575fac" />
