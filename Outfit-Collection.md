@@ -1,5 +1,5 @@
 ## Outfit Listing
-<img width="1799" height="905" alt="image" src="https://github.com/user-attachments/assets/50b14ff2-e30f-49ae-b6b7-507bcfe9524c" />
+[image](https://github.com/user-attachments/assets/50b14ff2-e30f-49ae-b6b7-507bcfe9524c)
 
 1) **Outfit List** - The list of your current outfits. Click one to edit.
 2) **Create New Outfit** - Create a new outfit. Parse an outfit code, or simply create a combination of multiple existing outfits.
