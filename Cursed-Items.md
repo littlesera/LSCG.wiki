@@ -43,7 +43,7 @@ NOTE: This crafted 'key item' might overlap with a slot in the applied outfit. I
 * Items applied will attempt to remove any currently work items in the same slots using the crafter's lock access.
   * A rando stranger giving you a cursed item will not replace a lover locked item, only a cursed item crafted by your owner can replace owner locked items, etc.
 
-## Quick Instructions!! (Thank you Utsumi~)
+## Quick Instructions
 1) Make sure you're using the LSCG v0.7.+
 2) In the LSCG settings -> [Outfit Collection](https://github.com/littlesera/LSCG/wiki/Outfit-Collection), make sure the outfit you want to use for a cursed item is in there
 3) In the LSCG Settings -> Cursed Items, make sure "Enable Cursed Items" is enabled
