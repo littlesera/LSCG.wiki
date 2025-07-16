@@ -45,7 +45,7 @@ NOTE: This crafted 'key item' might overlap with a slot in the applied outfit. I
 
 ## Quick Instructions!! (Thank you Utsumi~)
 1) Make sure you're using the LSCG v0.7.+
-2) In the LSCG settings -> Outfit Collection, make sure the outfit you want to use for a cursed item is in there
+2) In the LSCG settings -> [Outfit Collection](https://github.com/littlesera/LSCG/wiki/Outfit-Collection), make sure the outfit you want to use for a cursed item is in there
 3) In the LSCG Settings -> Cursed Items, make sure "Enable Cursed Items" is enabled
 4) In Page 2 of the Cursed Items, create a new Cursed Item.  Under "Cursed Item Name", name it whatever you wait. This will be the Key Word (mentioned in the wiki) to include when making your Crafted Item.  Make sure all the cursed item settings are to your liking
 5) In the Crafting screen, craft a new item.  Include "Cursed" and the Key Word in the crafted item's name/description.
