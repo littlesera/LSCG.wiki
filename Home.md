@@ -32,6 +32,8 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
 - Automatic application of "Splatters" item, cumplay, etc.
 ### [[Cursed Items|cursed-items]]
 - Craftable Items that, when worn, will apply specific outfit sets
+### [[Map Lighting|enhanced-lighting]]
+- Enhanced lighting engine for map rooms
 
 # Special Thanks
 
