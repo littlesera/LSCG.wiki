@@ -28,8 +28,7 @@ There are various spell effects available, and more may be added over time. You 
 * **Pairing** - Pairing effects require a second target for their full behavior. An example is orgasm siphoning, which 'steals' orgasms from the source, denying them, and 'gifts' them to the target.
 
 #### Outfit and Polymorph Effects
-Each of these takes a base64 encoded ItemBundle[] array of game assets that will be applied based on its configuration. You can get these encoded strings using BCX export in the wardrobe, or by using ```/lscg get-outfit-code [target]``` or ```/lscg get-polymorph-code [target]``` commands. Alternatively, you can use an MBS wheel set by entering its name in the same 'code' field. Finally, wardrobe outfits are available for use by using the numerical index of the wardrobe slot in the same 'code' field.
-* NOTE: To try and save bandwidth, pasted strings are parsed, and items that do not apply to the effect are removed. This means an encoded string of an entire appearance pasted into a polymorph effect will not save any of the clothing/items in the array. Recognize that this means you won't be able to copy an encoded string from an outfit effect to a polymorph effect and expect it to work.
+Each of these effects uses an outfit from your [LSCG Outfit Collection](outfit-collection), simply input the outfit key.
 
 ### Remote Access
 Control remote access to your magic settings. These are very similar to other LSCG remote settings with a few new bells and whistles.
