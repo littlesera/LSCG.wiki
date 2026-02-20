@@ -1,4 +1,5 @@
 This experimental feature adds a new enhanced lighting model to map rooms in the club.
+<img width="740" height="338" alt="image" src="https://github.com/user-attachments/assets/072cd4d7-7e51-47a4-9ab7-511959fe8756" />
 
 ## Settings
 <img width="400" height="240" alt="image" src="https://github.com/user-attachments/assets/da11cae7-d6b6-4843-aac0-5936ec6d341e" />
