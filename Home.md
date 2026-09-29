@@ -34,6 +34,8 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
 - Craftable Items that, when worn, will apply specific outfit sets
 ### [[Map Lighting|enhanced-lighting]]
 - Enhanced lighting engine for map rooms
+### [[Seech Analysis|speech-analysis]]
+- Detection of tone, profanity, reading level, or phrases and configured automatic reactions when spoken
 
 # Special Thanks
 
