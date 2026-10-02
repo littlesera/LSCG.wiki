@@ -6,6 +6,12 @@ All custom activities register themselves just like normal ones, and users of LS
 #### Special Activities
 - Grab/Release Tongue
   - If the receiver is also using LSCG, grabbing will garble their speech and prevent licking.
+- Hold/Let Go Of Leash
+  - The vanilla leash options from the character dialog, now on the neck in the activity menu too. Works on anyone you could leash in vanilla, with or without LSCG.
+- Clasp/Unclasp Leash
+  - While holding someone's leash, clasp it to another player's leash, or to their collar if their leash slot is free (they get the end of the leash). Clasp it to your own neck to clasp them to you.
+  - Both players need an up-to-date LSCG with leashing on. The clasp pulls both ways like Hold Hand, so if one of them leaves the room or walks off on a map, the other comes along. If anyone clasped together can't walk (say they're in floor shackles), nobody in the group can leave.
+  - Unclasp Leash (anyone with item permission on that end), taking a leash or collar off, or safewording undoes it. A vanilla padlock on a leash stops that end from being unclasped.
 - Hold/Release Hand
   - If the receiver is also using LSCG, will behave like a leash and work in both directions. The holder can use "Release Hand" activity to release.
 - Pinch/Release Ear
