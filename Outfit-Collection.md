@@ -68,7 +68,7 @@ NOTE: Crafted items carry their name and description in the outfit code, so outf
 
 BC's color picker opens with the character centered, just like the normal color screen.
 
-1. **LSCG controls** - **All Layers**, the **Opacity** slider, and **Translate**. Opacity and translation are saved in the outfit.
+1. **LSCG controls** - **All Layers**, the **Opacity** slider, and **Translate**.
 2. **Character** - With **Translate** on, drag on the character to move the selected layer.
 3. **Layers** - Pick a layer's color, or the whole item.
 
@@ -99,4 +99,4 @@ Notes:
 **Escape** (and the exit door) backs out one layer at a time: lock modal, item grid, item screen, editor, outfit list, LSCG main menu, and only then out of LSCG settings.
 
 ## To get an outfit code:
-```/lscg-outfit-code <target>```
+```/lscg get-outfit-code <target>```
