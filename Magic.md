@@ -37,7 +37,7 @@ Each spell can also be allowed for:
 * **Remove Curse** lifts a single magical effect from the target, unlike Dispel which lifts them all. The caster picks which one when casting (from what the target currently has on them), or "a random one". Voice casting lifts one at random.
 * **Grasping on the neck** can also *Tighten over time*: the hand squeezes harder every minute until the target passes out, then takes hold again once they recover. A repeat cast, or a Tightening/Loosening spell, tightens or eases it too.
 * **Effect delay.** Effects after the first normally wait 2 seconds after the one above. In the spell editor, tick **Custom delay** on an effect to pick your own (0 to take hold together, up to 30 seconds).
-* **Voice spell list.** `/lscg voice-spell-list` lists the spells you can cast by voice and the phrase that casts each.
+* **Spellbook.** `/lscg spellbook [voice/potion/all]` lists the spells you know, the phrase that voice-casts each, and which can be brewed into potions. See [Commands](Commands).
 
 ### Remote Access
 Control remote access to your magic settings. It works exactly like the other remote tabs; see [Hypnosis](Hypnosis#remote-access) for the full rules.
