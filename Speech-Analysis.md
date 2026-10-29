@@ -51,13 +51,15 @@ Two example rules ship with the module, both off: Negative tone → Shock, and P
 
 > NOTE: applying an outfit only remembers the slots *that reaction* changed. If someone ties your arms while a reaction has you gagged, taking the gag off later won't undo the arm ties, only the gag comes off.
 
-### Remote Tab
-![image](https://github.com/user-attachments/assets/53dfeca3-dc43-4775-9e74-fe490548b90c)
-Lets someone else configure your Speech Analysis, similar to how Collar, Magic™, and Hypnosis remote settings work.
+### Remote Access Tab
+Lets someone else configure your Speech Analysis. Same rules and options as the Hypnosis, Breathplay and Magic™ remote tabs (see [Hypnosis](Hypnosis#remote-access)).
 
-* **Allow remote configuration** - Master switch for remote access.
-* **Who can configure** - Owner only, up to owner + lovers, up to whitelist, up to friends, everyone except your blacklist, or everyone.
-* **Requires trance** - On by default. Remote configuration only works while you're hypnotized, on top of the permission level above.
+* **Use global defaults** - Take the level and allowed member ids from General > Remote Access.
+* **Allow remote configuration** - Master switch. The module must also be Enabled; a disabled module lets nobody in, owner included.
+* **Who can access** - Everyone, Everyone except blacklist, Friends, Dominants, Whitelist, Lovers or Owner. Your owner always passes.
+* **Allowed member ids** - Member numbers that get in whatever the level says.
+* **Requires trance** - On by default. Remote configuration only works while you're hypnotized, on top of the level above.
+* **Only the hypnotizer** - Only whoever hypnotized you may configure it (off by default).
 * **Allow lockout** - Lets someone with access lock the settings so you can't change them yourself. Only you can turn this on, and a safeword always clears an active lock.
 
 ## Quick Instructions
