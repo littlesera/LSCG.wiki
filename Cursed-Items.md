@@ -36,6 +36,8 @@ To craft a 'key item' for a curse:
 * Craft anything that includes the keywords "cursed" or "enchanted" in its name or description.
 * Make sure this crafted item also includes the Cursed Item Name from the above configuration.
 * That's it! Slap your new cursed item onto any consenting vulnerable victim and watch it grow!
+* When crafting, the cursed item dropdown lists your curses with the outfit each applies (e.g. "Maid (Uniform)"), and marks disabled ones.
+* If several curse names match an item's text, the longest name wins, so a craft for "Maid Uniform" is not taken by a curse named "Maid".
 
 NOTE: This crafted 'key item' might overlap with a slot in the applied outfit. If that is the case LSCG will follow this logic:
 * If the curse is inexhaustable, the key item will remain and the outfit's overlapping item will not be applied.
