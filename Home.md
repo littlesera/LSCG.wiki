@@ -21,7 +21,7 @@ javascript:(()=>{fetch('https://littlesera.github.io/LSCG/bundle.js').then(r=>r.
 ### [[Hypnosis|hypnosis]]
 - Customizable triggers, allowed users, cycling, immersion, suggestions.
 ### [[Breathplay|breathplay]]
-- Choking collar, suffocation when choked or all airways are plugged up.
+- Opt-in choking by hand, gag, or chain, plus a controllable choking collar.
 ### [[Drug Enhancements and Net gun|drug-enhancements-and-net-gun]]
 - Adds various support for sedatives, brainwashing, aphrodisiac, functional chloroform, and a net gun.
 ### [[Item Interactions|item-interactions]]
