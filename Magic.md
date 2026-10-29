@@ -30,31 +30,38 @@ Each spell can also be allowed for:
 * **Potions** - The spell can be 'brewed' into crafted bottles, glasses or mugs. The mod looks for the spell's name in the drink's crafted name or description, the same way the drug enhancement keywords work. Not possible for spells with a paired effect.
 
 ### Spell Effects
-Effects are grouped by what they do. Each one is described in the settings, so only the groups are listed here. More effects may be added over time.
+(replace the Warding line and add to "A few things worth knowing")
 
-* **Mind** - Hypnotizing, Slumbering, Commanding
-* **Senses** - Blinding, Deafening, X-Ray Vision, Astral Projection
-* **Form** - Enlarging, Polymorph, Outfit, Dissolving Clothes
-* **Binding** - Gagged, Petrifying, Tightening, Loosening, Disarming, Web, Slime, Conjured Ropes, Grasping
-* **Desire** - Arousing, Denying, Forced Orgasm, Siphoning, Pairing
-* **Harm** - Damaging
-* **Fortune** - Bless, Bane
-* **Warding** - Magic Barrier, Dispel
+* **Warding** - Magic Barrier, Dispel, Remove Curse
 
-A few things worth knowing:
-* **Effects that settings change.** Many effects have settings of their own in the spell editor: Damaging (type, dice roll, save), Dissolving Clothes (which layers), Web, Slime and Conjured Ropes (how many pieces, and optionally one of your crafted items), Commanding (which word, or ask the caster when casting), Grasping (which places), plus Outfit and Polymorph (which outfit, from your [LSCG Outfit Collection](outfit-collection)).
-* **Paired effects** need a second target. Pairing and Siphoning are the paired ones. Siphoning 'steals' orgasms from the source, denying them, and 'gifts' them to the target.
-* **Restraint and clothing effects clear themselves.** Web, Slime, Conjured Ropes, Grasping and Commanding's kneel, follow and stay all undo themselves when the spell ends, are dispelled, or you use your safeword. They never replace something you're already wearing, and they respect your item permissions.
-* **Grasping on the neck** is a choke, so it only works if you've allowed hand chokes in your Breathplay settings. Where the Echo clothing mod is installed, Grasping uses its Ghost Hand item.
-* **Beneficial effects** (Bless, Loosening, X-Ray Vision, Magic Barrier, Dispel) don't get a saving throw and last until removed.
+* **Remove Curse** lifts a single magical effect from the target, unlike Dispel which lifts them all. The caster picks which one when casting (from what the target currently has on them), or "a random one". Voice casting lifts one at random.
+* **Grasping on the neck** can also *Tighten over time*: the hand squeezes harder every minute until the target passes out, then takes hold again once they recover. A repeat cast, or a Tightening/Loosening spell, tightens or eases it too.
+* **Effect delay.** Effects after the first normally wait 2 seconds after the one above. In the spell editor, tick **Custom delay** on an effect to pick your own (0 to take hold together, up to 30 seconds).
+* **Voice spell list.** `/lscg voice-spell-list` lists the spells you can cast by voice and the phrase that casts each.
 
 ### Remote Access
-Control remote access to your magic settings. These are very similar to other LSCG remote settings with a few new bells and whistles.
+Control remote access to your magic settings. It works exactly like the other remote tabs; see [Hypnosis](Hypnosis#remote-access) for the full rules.
+* **Use global defaults** - Take the level and allowed member ids from General > Remote Access.
 * **Allow remote access** - Must be on to allow remote access to magic settings.
 * **Lockable** - Allow remote users to lock you out of your magic settings.
-* **Allowed members** - If filled in, only member numbers on this comma-separated list get remote access.
-* **Requires trance** - Remote access only works while you are hypnotized.
+* **Who can access** - Everyone, Everyone except blacklist, Friends, Dominants, Whitelist, Lovers or Owner. Your owner always passes.
+* **Allowed member ids** - Member numbers that get in whatever the level says.
+* **Requires trance** - Remote access only works while you are hypnotized (off by default for magic).
 * **Only the hypnotizer** - Remote access is only allowed for the person who hypnotized you.
+
+Settings that can be remotely configured:
+* Lock/unlock all magic settings
+* Require trance for remote access / limit access to the hypnotizer
+* Wild magic settings
+* Blocked spell effects
+* **Forbidden spell effects** (see below)
+* Defense and duration settings
+* Whether Polymorph may change genitals
+
+The access level, allowed member ids and the remote access switch itself stay yours.
+
+#### Forbidden effects
+A remote user with magic access can mark effects as **Forbidden** in the Effects table (next to your own *Block* and *Allow self*). You can no longer cast those: when you cast a spell, a forbidden effect fizzles on its step with a message only you see and the rest of the spell goes ahead. If every effect is forbidden the whole spell fizzles. Only a remote user can change this list; you see it read-only. The Effects table can be sorted by group or A-Z.
 
 Settings that can be remotely configured:
 * Lock/unlock all magic settings
