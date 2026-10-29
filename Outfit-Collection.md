@@ -100,3 +100,5 @@ Notes:
 
 ## To get an outfit code:
 ```/lscg get-outfit-code <target>```
+
+You can only copy someone's outfit if BC's item permission lets you use items on them. LSCG users can also choose **Who can copy my outfit** in General settings: Everyone, Whitelist (plus lovers and owner), or Nobody.
